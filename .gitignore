@@ -1,0 +1,10 @@
+# Visual Studio / C#
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+
+# PHP / Web
+vendor/
+node_modules/
+*.log
