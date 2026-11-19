@@ -33,4 +33,7 @@ Mini-project submitted for the December 1 exam assignment, demonstrating a C# Wi
 
 - Initial repository and `.gitignore` configured.
 - MySQL `mini_shop_db` schema and sample menu items created.
-- C# Windows Forms app connected to MySQL and loading products into a `DataGridView`.
+- C# Windows Forms app connected to MySQL (`MySql.Data`) with:
+  - Automatic product loading on startup and read-only grid selection
+  - Transactional order placement writing to `orders` and `order_items`
+  - Menu / Orders view toggle with order controls disabled while inspecting past orders
