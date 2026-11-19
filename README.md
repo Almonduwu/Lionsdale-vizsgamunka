@@ -1,4 +1,4 @@
-# Exam Mini-Project (Desktop & Web)
+# Exam Project (Desktop & Web)
 
 Mini-project submitted for the December 1 exam assignment, demonstrating a C# Windows Forms desktop application and a web application (PHP, JavaScript, TypeScript, AJAX) backed by a MySQL database.
 
