@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 19, 2026 at 01:39 PM
+-- Generation Time: Nov 20, 2026 at 09:42 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -44,7 +44,9 @@ INSERT INTO `orders` (`id`, `customer_name`, `total_amount`, `order_date`) VALUE
 (25, 'Noah Miller', 15.00, '2026-11-19 12:38:00'),
 (26, 'Chloe Bennett', 9.00, '2026-11-19 12:38:13'),
 (27, 'Ethan Brooks', 10.50, '2026-11-19 12:38:26'),
-(28, 'Hannah Reid', 6.00, '2026-11-19 12:38:39');
+(28, 'Hannah Reid', 6.00, '2026-11-19 12:38:39'),
+(29, 'Dumaragu Simon', 850.00, '2026-11-20 08:03:12'),
+(30, 'Bud Spencer', 110.00, '2026-11-20 08:41:33');
 
 -- --------------------------------------------------------
 
@@ -69,7 +71,9 @@ INSERT INTO `order_items` (`id`, `order_id`, `product_id`, `quantity`) VALUES
 (68, 25, 3, 2),
 (69, 26, 8, 2),
 (70, 27, 4, 3),
-(71, 28, 7, 2);
+(71, 28, 7, 2),
+(72, 29, 1, 100),
+(73, 30, 2, 10);
 
 -- --------------------------------------------------------
 
@@ -130,13 +134,13 @@ ALTER TABLE `products`
 -- AUTO_INCREMENT for table `orders`
 --
 ALTER TABLE `orders`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=29;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=31;
 
 --
 -- AUTO_INCREMENT for table `order_items`
 --
 ALTER TABLE `order_items`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=72;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=74;
 
 --
 -- AUTO_INCREMENT for table `products`

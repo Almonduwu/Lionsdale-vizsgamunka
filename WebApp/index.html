@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Shop — Web Order App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 16px;
+        }
+        .toolbar {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+        .order-form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 16px;
+            padding: 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+        }
+        th, td {
+            border: 1px solid #d1d5db;
+            padding: 8px 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f3f4f6;
+        }
+        tbody tr[data-product-id] {
+            cursor: pointer;
+        }
+        tbody tr[data-product-id]:hover {
+            background-color: #f9fafb;
+        }
+        #statusMessage {
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mini Shop</h1>
+
+    <div class="toolbar">
+        <button id="btnMenu" type="button">Menu</button>
+        <button id="btnOrders" type="button">Orders</button>
+    </div>
+
+    <div class="order-form">
+        <label for="selectProduct">Item:</label>
+        <select id="selectProduct"></select>
+
+        <label for="txtCustomerName">Customer:</label>
+        <input id="txtCustomerName" type="text" placeholder="Customer name" />
+
+        <label for="numQuantity">Qty:</label>
+        <input id="numQuantity" type="number" min="1" value="1" style="width: 70px;" />
+
+        <button id="btnPlaceOrder" type="button">Place Order</button>
+    </div>
+
+    <div id="statusMessage"></div>
+
+    <table>
+        <thead id="tableHead"></thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

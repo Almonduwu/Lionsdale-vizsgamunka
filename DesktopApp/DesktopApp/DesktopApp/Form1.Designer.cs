@@ -51,7 +51,7 @@
             // 
             // btnLoad
             // 
-            btnLoad.Location = new Point(316, 25);
+            btnLoad.Location = new Point(80, 23);
             btnLoad.Name = "btnLoad";
             btnLoad.Size = new Size(94, 29);
             btnLoad.TabIndex = 1;
@@ -61,14 +61,14 @@
             // 
             // txtCustomerName
             // 
-            txtCustomerName.Location = new Point(460, 40);
+            txtCustomerName.Location = new Point(379, 58);
             txtCustomerName.Name = "txtCustomerName";
             txtCustomerName.Size = new Size(125, 27);
             txtCustomerName.TabIndex = 2;
             // 
             // numQuantity
             // 
-            numQuantity.Location = new Point(100, 40);
+            numQuantity.Location = new Point(196, 58);
             numQuantity.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numQuantity.Name = "numQuantity";
             numQuantity.Size = new Size(150, 27);
@@ -77,7 +77,7 @@
             // 
             // btnPlaceOrder
             // 
-            btnPlaceOrder.Location = new Point(630, 40);
+            btnPlaceOrder.Location = new Point(538, 56);
             btnPlaceOrder.Name = "btnPlaceOrder";
             btnPlaceOrder.Size = new Size(94, 29);
             btnPlaceOrder.TabIndex = 4;
@@ -88,7 +88,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(461, 12);
+            label1.Location = new Point(380, 30);
             label1.Name = "label1";
             label1.Size = new Size(120, 20);
             label1.TabIndex = 5;
@@ -97,7 +97,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(122, 12);
+            label2.Location = new Point(218, 30);
             label2.Name = "label2";
             label2.Size = new Size(118, 20);
             label2.TabIndex = 6;
@@ -105,7 +105,7 @@
             // 
             // btnOrders
             // 
-            btnOrders.Location = new Point(316, 60);
+            btnOrders.Location = new Point(80, 58);
             btnOrders.Name = "btnOrders";
             btnOrders.Size = new Size(94, 29);
             btnOrders.TabIndex = 7;

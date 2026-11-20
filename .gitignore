@@ -4,8 +4,14 @@
 [Oo]bj/
 *.user
 *.suo
+*.cache
+*.log
 
-# PHP / Web
+# PHP / Web / Node
 vendor/
 node_modules/
-*.log
+
+# OS / Editor
+Thumbs.db
+desktop.ini
+.DS_Store

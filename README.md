@@ -1,6 +1,6 @@
 # Exam Project (Desktop & Web)
 
-Mini-project submitted for the December 1 exam assignment, demonstrating a C# Windows Forms desktop application and a web application (PHP, JavaScript, TypeScript, AJAX) backed by a MySQL database.
+Project submitted for the December 1 exam assignment, demonstrating a C# Windows Forms desktop application and a web application (PHP, JavaScript, TypeScript, AJAX) backed by a MySQL database.
 
 ## Folder Structure
 
@@ -17,17 +17,18 @@ Mini-project submitted for the December 1 exam assignment, demonstrating a C# Wi
 ## Setup Instructions
 
 1. **Database:**
-   - Start MySQL (e.g., via XAMPP).
-   - Create database `mini_shop_db` and import the `.sql` file from `Database/` (or run the schema/seed scripts).
-   - Default local connection assumes `localhost`, user `root`, and no password.
+  - Start MySQL (e.g., via XAMPP).
+  - Create database `mini_shop_db` and import the `.sql` file from `Database/` (or run the schema/seed scripts).
+  - Default local connection assumes `localhost`, user `root`, and no password.
 
 2. **Desktop App (C#):**
-   - Open the solution/project inside `DesktopApp/` in Visual Studio.
-   - Restore NuGet packages (`MySql.Data`) if needed and run (`F5`).
+  - Open the solution/project inside `DesktopApp/` in Visual Studio.
+  - Restore NuGet packages (`MySql.Data`) if needed and run (`F5`).
 
 3. **Web App (PHP + TypeScript):**
-   - Place or serve `WebApp/` through your local PHP/Apache server.
-   - Compile TypeScript files (`tsc`) into the JavaScript output folder when making `.ts` changes.
+  - Configure an Apache `Alias` for `/webapp` pointing to `WebApp/` (`Require all granted`) and restart Apache.
+  - Compile TypeScript files (`npx tsc` inside `WebApp/`) into `WebApp/js/` when making `.ts` changes.
+  - Open `http://localhost/webapp/index.html` in the browser.
 
 ## Progress Notes
 
@@ -37,3 +38,6 @@ Mini-project submitted for the December 1 exam assignment, demonstrating a C# Wi
   - Automatic product loading on startup and read-only grid selection
   - Transactional order placement writing to `orders` and `order_items`
   - Menu / Orders view toggle with order controls disabled while inspecting past orders
+- Web app backend (`db.php`, `get_products.php`, `get_orders.php`, `place_order.php`) implemented using PDO and database transactions.
+- TypeScript frontend (`src/app.ts` compiled to `js/app.js`) wired up with AJAX (`fetch`) for menu loading, order creation, and switching between Menu and Orders views (with order controls disabled on the Orders view).
+- Verified Apache `/webapp` alias serving and HTTP `200` AJAX/UI behavior in browser DevTools.
