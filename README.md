@@ -43,5 +43,5 @@ Project submitted for the December 1 exam assignment, demonstrating a C# Windows
 - Verified Apache `/webapp` alias serving and HTTP `200` AJAX/UI behavior in browser DevTools.
 
 ## Made by:
-Angeli János
-Darabos Lénárd Dávid
+- Angeli János
+- Darabos Lénárd Dávid
