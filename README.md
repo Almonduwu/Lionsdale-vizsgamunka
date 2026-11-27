@@ -41,3 +41,7 @@ Project submitted for the December 1 exam assignment, demonstrating a C# Windows
 - Web app backend (`db.php`, `get_products.php`, `get_orders.php`, `place_order.php`) implemented using PDO and database transactions.
 - TypeScript frontend (`src/app.ts` compiled to `js/app.js`) wired up with AJAX (`fetch`) for menu loading, order creation, and switching between Menu and Orders views (with order controls disabled on the Orders view).
 - Verified Apache `/webapp` alias serving and HTTP `200` AJAX/UI behavior in browser DevTools.
+
+## Made by:
+Angeli János
+Darabos Lénárd Dávid
