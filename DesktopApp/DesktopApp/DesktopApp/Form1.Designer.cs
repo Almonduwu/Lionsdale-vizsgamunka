@@ -61,7 +61,7 @@
             // 
             // txtCustomerName
             // 
-            txtCustomerName.Location = new Point(379, 58);
+            txtCustomerName.Location = new Point(380, 60);
             txtCustomerName.Name = "txtCustomerName";
             txtCustomerName.Size = new Size(125, 27);
             txtCustomerName.TabIndex = 2;
